@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Syed Zoraiz Asif - Computer Science student at the University of Arizona">
+  <title>Zoraiz Asif | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">&#9776;</button>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1>Syed Zoraiz Asif</h1>
+      <h2 class="typed" id="typed">Computer Science Student</h2>
+      <p class="hero-text">
+        I'm a CS student at the University of Arizona, minoring in Business. I like
+        building things people can actually use, whether that's a health tracking tool
+        at a hackathon or a web app for class.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="resume.pdf" class="btn btn-outline" target="_blank">Resume</a>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I grew up in Islamabad, Pakistan, and came to Tucson in 2024 to study
+            Computer Science at the University of Arizona. Alongside my major, I'm minoring
+            in Business Administration because I like understanding both how software is
+            built and why it matters to the people who use it.
+          </p>
+          <p>
+            Outside of class, I work as a Technical Consultant with UITS, supporting
+            faculty, staff and students, and I compete in hackathons. Our team won
+            2nd place at Hack Arizona with SafeLoop, a disease surveillance system for the
+            state of Arizona.
+          </p>
+        </div>
+        <div class="about-card">
+          <h3>Education</h3>
+          <p class="about-school">University of Arizona</p>
+          <p>B.S. Computer Science</p>
+          <p>Minor: Business Administration</p>
+          <p class="muted">Expected graduation: Fall 2027</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <h2 class="section-title">Projects</h2>
+      <div class="project-grid">
+
+        <article class="project-card featured">
+          <span class="badge">2nd Place &middot; Hack Arizona</span>
+          <h3>SafeLoop</h3>
+          <p class="project-sub">Health Surveillance System</p>
+          <p>
+            A self-reporting disease surveillance system for Arizona. A real-time data
+            pipeline in Go applies the One Health principle to spot early signs of
+            outbreaks from user-reported symptoms, and an interactive React map shows
+            live disease trends across Arizona ZIP codes. Gemini generates visual analysis
+            for public health officers, with Spanish language support for residents.
+          </p>
+          <ul class="tags">
+            <li>Go</li><li>React</li><li>Tailwind</li><li>Gemini</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <h3>Music Library System</h3>
+          <p class="project-sub">Java &middot; Summer 2025</p>
+          <p>
+            A 1,200-line object-oriented Java application for managing songs, playlists and
+            users, with a modular design across Library, Playlist, Song, User and
+            UserCollection classes.
+          </p>
+          <ul class="tags">
+            <li>Java</li><li>OOP</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <h3>HashMap Implementation</h3>
+          <p class="project-sub">Java &middot; Summer 2025</p>
+          <p>
+            A HashMap built from scratch in Java with insertion, lookup and removal,
+            plus custom hashing logic for fast storage and retrieval of key-value pairs.
+          </p>
+          <ul class="tags">
+            <li>Java</li><li>Data Structures</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <h3>Battleship Game</h3>
+          <p class="project-sub">Python &middot; Spring 2025</p>
+          <p>
+            An interactive grid-based Battleship game with ship placement logic, hit
+            detection and support for playing multiple rounds.
+          </p>
+          <ul class="tags">
+            <li>Python</li><li>Game Logic</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="experience" class="section reveal">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-date">Sep 2025 &ndash; Present</div>
+          <div class="timeline-content">
+            <h3>Technical Consultant</h3>
+            <p class="timeline-org">UITS, University of Arizona &middot; College of Nursing</p>
+            <ul>
+              <li>Provide technical support to 100+ faculty, staff and students.</li>
+              <li>Troubleshoot hardware, software and network issues through help desk tickets and in-person support.</li>
+              <li>Set up, configure and maintain computers, printers and audiovisual equipment.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Aug 2024 &ndash; Aug 2025</div>
+          <div class="timeline-content">
+            <h3>Team Lead, Event Operations</h3>
+            <p class="timeline-org">Student Union, University of Arizona</p>
+            <ul>
+              <li>Led a team of 6&ndash;12 student staff running catering for campus-wide conferences, banquets and alumni events.</li>
+              <li>Coordinated logistics, food service and venue setup for events of 600+ guests.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul class="tags">
+            <li>Python</li><li>Java</li><li>C</li><li>C++</li><li>Go</li>
+            <li>Ruby</li><li>Haskell</li><li>MIPS</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Web</h3>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li>
+            <li>Express</li><li>MongoDB</li><li>React</li><li>Tailwind</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools &amp; Platforms</h3>
+          <ul class="tags">
+            <li>Git</li><li>Docker</li><li>VS Code</li><li>Eclipse</li>
+            <li>PyCharm</li><li>Windows</li><li>Linux</li><li>macOS</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal contact">
+      <h2 class="section-title">Get In Touch</h2>
+      <p>
+        I'm looking for internship opportunities for Summer 2027.
+        Feel free to reach out!
+      </p>
+      <div class="contact-links">
+        <a href="mailto:asifzoraiz15@gmail.com" class="btn btn-primary">Email Me</a>
+        <a href="https://www.linkedin.com/in/syed-zoraiz-asif" class="btn btn-outline" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Syed Zoraiz Asif &middot; Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
