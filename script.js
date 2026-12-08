@@ -1,20 +1,6 @@
 document.getElementById("year").textContent = new Date().getFullYear();
 
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
-
-menuToggle.addEventListener("click", function () {
-  navLinks.classList.toggle("open");
-});
-
 const links = document.querySelectorAll(".nav-links a");
-
-for (let i = 0; i < links.length; i++) {
-  links[i].addEventListener("click", function () {
-    navLinks.classList.remove("open");
-  });
-}
-
 const sections = document.querySelectorAll(".reveal");
 
 function updatePage() {
