@@ -9,9 +9,9 @@
 </head>
 <body>
 
-  <header class="navbar">
+  <header class="top-bar">
     <nav>
-      <ul class="nav-links">
+      <ul class="menu-links">
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
@@ -22,23 +22,23 @@
   </header>
 
   <main>
-    <section class="hero">
-      <p class="hero-greeting">Hi, I'm</p>
+    <section class="intro">
+      <p class="greeting">Hi, I'm</p>
       <h1>Syed Zoraiz Asif</h1>
-      <p class="hero-text">
+      <p class="intro-text">
         I'm a CS student at the University of Arizona, minoring in Business. I like
         building things people can actually use, whether that's a health tracking tool
         at a hackathon or a web app for class.
       </p>
       <div>
-        <a href="#projects" class="btn btn-primary">View My Work</a>
-        <a href="resume.pdf" class="btn btn-outline" target="_blank">Resume</a>
+        <a href="#projects" class="button blue-button">View My Work</a>
+        <a href="resume.pdf" class="button white-button" target="_blank">Resume</a>
       </div>
     </section>
 
-    <section id="about" class="section reveal">
-      <h2 class="section-title">About Me</h2>
-      <div class="about-grid">
+    <section id="about" class="section fade-in">
+      <h2 class="section-heading">About Me</h2>
+      <div class="about-row">
         <div class="about-text">
           <p>
             I grew up in Islamabad, Pakistan, and came to Tucson in 2024 to study
@@ -53,24 +53,24 @@
             state of Arizona.
           </p>
         </div>
-        <div class="about-card">
+        <div class="education-box">
           <h3>Education</h3>
-          <p class="about-school">University of Arizona</p>
+          <p class="school-name">University of Arizona</p>
           <p>B.S. Computer Science</p>
           <p>Minor: Business Administration</p>
-          <p class="muted">Expected graduation: Fall 2027</p>
+          <p class="gray-text">Expected graduation: Fall 2027</p>
         </div>
       </div>
     </section>
 
-    <section id="projects" class="section reveal">
-      <h2 class="section-title">Projects</h2>
-      <div class="project-grid">
+    <section id="projects" class="section fade-in">
+      <h2 class="section-heading">Projects</h2>
+      <div class="projects-row">
 
-        <article class="project-card featured">
-          <span class="badge">2nd Place &middot; Hack Arizona</span>
+        <article class="project-box big-project">
+          <span class="award">2nd Place &middot; Hack Arizona</span>
           <h3>SafeLoop</h3>
-          <p class="project-sub">Health Surveillance System</p>
+          <p class="project-info">Health Surveillance System</p>
           <p>
             A self-reporting disease surveillance system for Arizona. A real-time data
             pipeline in Go applies the One Health principle to spot early signs of
@@ -78,44 +78,44 @@
             live disease trends across Arizona ZIP codes. Gemini generates visual analysis
             for public health officers, with Spanish language support for residents.
           </p>
-          <ul class="tags">
+          <ul class="tag-list">
             <li>Go</li><li>React</li><li>Tailwind</li><li>Gemini</li>
           </ul>
         </article>
 
-        <article class="project-card">
+        <article class="project-box">
           <h3>Music Library System</h3>
-          <p class="project-sub">Java &middot; Summer 2025</p>
+          <p class="project-info">Java &middot; Summer 2025</p>
           <p>
             A 1,200-line object-oriented Java application for managing songs, playlists and
             users, with a modular design across Library, Playlist, Song, User and
             UserCollection classes.
           </p>
-          <ul class="tags">
+          <ul class="tag-list">
             <li>Java</li><li>OOP</li>
           </ul>
         </article>
 
-        <article class="project-card">
+        <article class="project-box">
           <h3>HashMap Implementation</h3>
-          <p class="project-sub">Java &middot; Summer 2025</p>
+          <p class="project-info">Java &middot; Summer 2025</p>
           <p>
             A HashMap built from scratch in Java with insertion, lookup and removal,
             plus custom hashing logic for fast storage and retrieval of key-value pairs.
           </p>
-          <ul class="tags">
+          <ul class="tag-list">
             <li>Java</li><li>Data Structures</li>
           </ul>
         </article>
 
-        <article class="project-card">
+        <article class="project-box">
           <h3>Battleship Game</h3>
-          <p class="project-sub">Python &middot; Spring 2025</p>
+          <p class="project-info">Python &middot; Spring 2025</p>
           <p>
             An interactive grid-based Battleship game with ship placement logic, hit
             detection and support for playing multiple rounds.
           </p>
-          <ul class="tags">
+          <ul class="tag-list">
             <li>Python</li><li>Game Logic</li>
           </ul>
         </article>
@@ -123,15 +123,15 @@
       </div>
     </section>
 
-    <section id="experience" class="section reveal">
-      <h2 class="section-title">Experience</h2>
-      <div class="timeline">
+    <section id="experience" class="section fade-in">
+      <h2 class="section-heading">Experience</h2>
+      <div class="job-list">
 
-        <div class="timeline-item">
-          <div class="timeline-date">Summer 2027 (Incoming)</div>
-          <div class="timeline-content">
+        <div class="job">
+          <div class="job-date">Summer 2027 (Incoming)</div>
+          <div class="job-details">
             <h3>Summer Associate Intern</h3>
-            <p class="timeline-org">Berkeley Research Group (BRG) &middot; FIA &middot; New York, NY</p>
+            <p class="company">Berkeley Research Group (BRG) &middot; FIA &middot; New York, NY</p>
             <ul>
               <li>Will support consulting projects with research, data collection and analysis.</li>
               <li>Will work with tools like Excel, SQL and Python to help with client reports.</li>
@@ -139,11 +139,11 @@
           </div>
         </div>
 
-        <div class="timeline-item">
-          <div class="timeline-date">Sep 2025 &ndash; Present</div>
-          <div class="timeline-content">
+        <div class="job">
+          <div class="job-date">Sep 2025 &ndash; Present</div>
+          <div class="job-details">
             <h3>Technical Consultant</h3>
-            <p class="timeline-org">UITS, University of Arizona &middot; College of Nursing</p>
+            <p class="company">UITS, University of Arizona &middot; College of Nursing</p>
             <ul>
               <li>Provide technical support to 100+ faculty, staff and students.</li>
               <li>Troubleshoot hardware, software and network issues through help desk tickets and in-person support.</li>
@@ -152,11 +152,11 @@
           </div>
         </div>
 
-        <div class="timeline-item">
-          <div class="timeline-date">Aug 2024 &ndash; Aug 2025</div>
-          <div class="timeline-content">
+        <div class="job">
+          <div class="job-date">Aug 2024 &ndash; Aug 2025</div>
+          <div class="job-details">
             <h3>Team Lead, Event Operations</h3>
-            <p class="timeline-org">Student Union, University of Arizona</p>
+            <p class="company">Student Union, University of Arizona</p>
             <ul>
               <li>Led a team of 6&ndash;12 student staff running catering for campus-wide conferences, banquets and alumni events.</li>
               <li>Coordinated logistics, food service and venue setup for events of 600+ guests.</li>
@@ -167,26 +167,26 @@
       </div>
     </section>
 
-    <section id="skills" class="section reveal">
-      <h2 class="section-title">Skills</h2>
-      <div class="skills-grid">
-        <div class="skill-group">
+    <section id="skills" class="section fade-in">
+      <h2 class="section-heading">Skills</h2>
+      <div class="skills-row">
+        <div class="skill-box">
           <h3>Languages</h3>
-          <ul class="tags">
+          <ul class="tag-list">
             <li>Python</li><li>Java</li><li>C</li><li>C++</li><li>Go</li>
             <li>Ruby</li><li>Haskell</li><li>MIPS</li>
           </ul>
         </div>
-        <div class="skill-group">
+        <div class="skill-box">
           <h3>Web</h3>
-          <ul class="tags">
+          <ul class="tag-list">
             <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li>
             <li>Express</li><li>MongoDB</li><li>React</li><li>Tailwind</li>
           </ul>
         </div>
-        <div class="skill-group">
+        <div class="skill-box">
           <h3>Tools &amp; Platforms</h3>
-          <ul class="tags">
+          <ul class="tag-list">
             <li>Git</li><li>Docker</li><li>VS Code</li><li>Eclipse</li>
             <li>PyCharm</li><li>Windows</li><li>Linux</li><li>macOS</li>
           </ul>
@@ -194,11 +194,11 @@
       </div>
     </section>
 
-    <section id="contact" class="section reveal contact">
-      <h2 class="section-title">Get In Touch</h2>
+    <section id="contact" class="section fade-in contact">
+      <h2 class="section-heading">Get In Touch</h2>
       <div>
-        <a href="mailto:asifzoraiz15@gmail.com" class="btn btn-primary">Email Me</a>
-        <a href="https://www.linkedin.com/in/syed-zoraiz-asif" class="btn btn-outline" target="_blank">LinkedIn</a>
+        <a href="mailto:asifzoraiz15@gmail.com" class="button blue-button">Email Me</a>
+        <a href="https://www.linkedin.com/in/syed-zoraiz-asif" class="button white-button" target="_blank">LinkedIn</a>
       </div>
     </section>
   </main>

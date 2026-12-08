@@ -13,7 +13,7 @@ h1, h2, h3 {
   margin-top: 0;
 }
 
-.navbar {
+.top-bar {
   position: fixed;
   top: 0;
   left: 0;
@@ -25,48 +25,48 @@ h1, h2, h3 {
   border-bottom: 1px solid #e2e8f0;
 }
 
-.nav-links {
+.menu-links {
   display: flex;
   list-style: none;
   margin: 0;
 }
 
-.nav-links li {
+.menu-links li {
   margin-left: 30px;
 }
 
-.nav-links a {
+.menu-links a {
   color: #475569;
   font-weight: bold;
 }
 
-.nav-links a:hover,
-.nav-links a.active {
+.menu-links a:hover,
+.menu-links a.current {
   color: #0284c7;
 }
 
-.hero {
+.intro {
   padding: 150px 80px;
 }
 
-.hero-greeting {
+.greeting {
   color: #0284c7;
   font-size: 18px;
   margin: 0;
 }
 
-.hero h1 {
+.intro h1 {
   font-size: 60px;
   margin: 5px 0 20px 0;
 }
 
-.hero-text {
+.intro-text {
   max-width: 600px;
   color: #475569;
   margin-bottom: 30px;
 }
 
-.btn {
+.button {
   display: inline-block;
   padding: 12px 25px;
   margin-right: 10px;
@@ -74,22 +74,22 @@ h1, h2, h3 {
   font-weight: bold;
 }
 
-.btn-primary {
+.blue-button {
   background-color: #0284c7;
   color: white;
   border: 2px solid #0284c7;
 }
 
-.btn-primary:hover {
+.blue-button:hover {
   background-color: #0369a1;
 }
 
-.btn-outline {
+.white-button {
   border: 2px solid #0284c7;
   color: #0284c7;
 }
 
-.btn-outline:hover {
+.white-button:hover {
   background-color: #f0f9ff;
 }
 
@@ -99,7 +99,7 @@ h1, h2, h3 {
   margin: 0 auto;
 }
 
-.section-title {
+.section-heading {
   font-size: 32px;
   display: inline-block;
   padding-bottom: 5px;
@@ -107,7 +107,7 @@ h1, h2, h3 {
   border-bottom: 3px solid #0284c7;
 }
 
-.about-grid {
+.about-row {
   display: flex;
   gap: 40px;
 }
@@ -117,7 +117,7 @@ h1, h2, h3 {
   color: #475569;
 }
 
-.about-card {
+.education-box {
   flex: 1;
   background-color: #f8fafc;
   border: 1px solid #e2e8f0;
@@ -125,31 +125,31 @@ h1, h2, h3 {
   padding: 25px;
 }
 
-.about-card h3 {
+.education-box h3 {
   color: #0284c7;
   font-size: 16px;
   margin-bottom: 10px;
 }
 
-.about-card p {
+.education-box p {
   margin: 5px 0;
 }
 
-.about-school {
+.school-name {
   font-weight: bold;
 }
 
-.muted {
+.gray-text {
   color: #475569;
 }
 
-.project-grid {
+.projects-row {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
 }
 
-.project-card {
+.project-box {
   flex: 1;
   min-width: 250px;
   background-color: #f8fafc;
@@ -158,24 +158,24 @@ h1, h2, h3 {
   padding: 25px;
 }
 
-.project-card:hover {
+.project-box:hover {
   border-color: #0284c7;
 }
 
-.featured {
+.big-project {
   min-width: 90%;
 }
 
-.project-card p {
+.project-box p {
   color: #475569;
 }
 
-.project-card .project-sub {
+.project-box .project-info {
   color: #0284c7;
   font-size: 14px;
 }
 
-.badge {
+.award {
   display: inline-block;
   background-color: #e0f2fe;
   color: #0284c7;
@@ -186,12 +186,12 @@ h1, h2, h3 {
   margin-bottom: 10px;
 }
 
-.tags {
+.tag-list {
   padding: 0;
   margin: 15px 0 0 0;
 }
 
-.tags li {
+.tag-list li {
   display: inline-block;
   background-color: white;
   border: 1px solid #e2e8f0;
@@ -201,41 +201,41 @@ h1, h2, h3 {
   border-radius: 6px;
 }
 
-.timeline {
+.job-list {
   border-left: 2px solid #0284c7;
   padding-left: 30px;
 }
 
-.timeline-item {
+.job {
   margin-bottom: 40px;
 }
 
-.timeline-date {
+.job-date {
   color: #0284c7;
   font-size: 14px;
   font-weight: bold;
 }
 
-.timeline-content h3 {
+.job-details h3 {
   margin-bottom: 0;
 }
 
-.timeline-org {
+.company {
   color: #475569;
   margin-top: 0;
 }
 
-.timeline-content ul {
+.job-details ul {
   color: #475569;
 }
 
-.skills-grid {
+.skills-row {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
 }
 
-.skill-group {
+.skill-box {
   flex: 1;
   min-width: 250px;
   background-color: #f8fafc;
@@ -256,11 +256,11 @@ footer {
   font-size: 14px;
 }
 
-.reveal {
+.fade-in {
   opacity: 0;
   transition: opacity 0.8s;
 }
 
-.visible {
+.shown {
   opacity: 1;
 }

@@ -1,7 +1,7 @@
 document.getElementById("year").textContent = new Date().getFullYear();
 
-const menuLinks = document.querySelectorAll(".nav-links a");
-const pageSections = document.querySelectorAll(".reveal");
+const menuLinks = document.querySelectorAll(".menu-links a");
+const pageSections = document.querySelectorAll(".fade-in");
 
 function updateOnScroll() {
   let sectionOnScreen = "";
@@ -10,7 +10,7 @@ function updateOnScroll() {
     const distanceFromTop = pageSections[i].getBoundingClientRect().top;
 
     if (distanceFromTop < window.innerHeight - 100) {
-      pageSections[i].classList.add("visible");
+      pageSections[i].classList.add("shown");
     }
 
     if (distanceFromTop < 150) {
@@ -20,9 +20,9 @@ function updateOnScroll() {
 
   for (let i = 0; i < menuLinks.length; i++) {
     if (menuLinks[i].getAttribute("href") === "#" + sectionOnScreen) {
-      menuLinks[i].classList.add("active");
+      menuLinks[i].classList.add("current");
     } else {
-      menuLinks[i].classList.remove("active");
+      menuLinks[i].classList.remove("current");
     }
   }
 }
