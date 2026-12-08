@@ -173,13 +173,10 @@ h1, h2, h3 {
   color: #475569;
 }
 
-.project-sub {
-  font-size: 14px;
-  margin-top: 0;
-}
-
 .project-card .project-sub {
   color: #0284c7;
+  font-size: 14px;
+  margin-top: 0;
 }
 
 .badge {

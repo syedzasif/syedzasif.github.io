@@ -1,31 +1,31 @@
 document.getElementById("year").textContent = new Date().getFullYear();
 
-const links = document.querySelectorAll(".nav-links a");
-const sections = document.querySelectorAll(".reveal");
+const menuLinks = document.querySelectorAll(".nav-links a");
+const pageSections = document.querySelectorAll(".reveal");
 
-function updatePage() {
-  let currentId = "";
+function updateOnScroll() {
+  let sectionOnScreen = "";
 
-  for (let i = 0; i < sections.length; i++) {
-    const top = sections[i].getBoundingClientRect().top;
+  for (let i = 0; i < pageSections.length; i++) {
+    const distanceFromTop = pageSections[i].getBoundingClientRect().top;
 
-    if (top < window.innerHeight - 100) {
-      sections[i].classList.add("visible");
+    if (distanceFromTop < window.innerHeight - 100) {
+      pageSections[i].classList.add("visible");
     }
 
-    if (top < 150) {
-      currentId = sections[i].id;
+    if (distanceFromTop < 150) {
+      sectionOnScreen = pageSections[i].id;
     }
   }
 
-  for (let i = 0; i < links.length; i++) {
-    if (links[i].getAttribute("href") === "#" + currentId) {
-      links[i].classList.add("active");
+  for (let i = 0; i < menuLinks.length; i++) {
+    if (menuLinks[i].getAttribute("href") === "#" + sectionOnScreen) {
+      menuLinks[i].classList.add("active");
     } else {
-      links[i].classList.remove("active");
+      menuLinks[i].classList.remove("active");
     }
   }
 }
 
-window.addEventListener("scroll", updatePage);
-updatePage();
+window.addEventListener("scroll", updateOnScroll);
+updateOnScroll();
