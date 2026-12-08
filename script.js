@@ -11,42 +11,6 @@ navLinks.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", () => navLinks.classList.remove("open"));
 });
 
-const roles = [
-  "Computer Science Student",
-  "Full-Stack Developer",
-  "Hackathon Winner",
-  "IT Technical Consultant",
-];
-const typedEl = document.getElementById("typed");
-let roleIndex = 0;
-let charIndex = 0;
-let deleting = false;
-
-function typeLoop() {
-  const current = roles[roleIndex];
-
-  if (deleting) {
-    charIndex--;
-  } else {
-    charIndex++;
-  }
-  typedEl.textContent = current.substring(0, charIndex);
-
-  let delay = deleting ? 50 : 100;
-
-  if (!deleting && charIndex === current.length) {
-    delay = 1800;
-    deleting = true;
-  } else if (deleting && charIndex === 0) {
-    deleting = false;
-    roleIndex = (roleIndex + 1) % roles.length;
-    delay = 400;
-  }
-
-  setTimeout(typeLoop, delay);
-}
-typeLoop();
-
 const revealObserver = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
